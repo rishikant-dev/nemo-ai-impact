@@ -33,14 +33,14 @@ jobs:
       - name: Prebuild Android native project
         run: npx expo prebuild --platform android --non-interactive
 
-      - name: Build release-ready debug APK
+      - name: Build standalone release APK
         run: |
           cd android
           chmod +x gradlew
-          ./gradlew assembleDebug
+          ./gradlew assembleRelease
 
       - name: Upload APK artifact
         uses: actions/upload-artifact@v4
         with:
-          name: nemo-ai-impact-apk
-          path: mobile/android/app/build/outputs/apk/debug/app-debug.apk
+          name: nemo-ai-impact-release-apk
+          path: mobile/android/app/build/outputs/apk/release/app-release.apk
