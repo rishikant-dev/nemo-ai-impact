@@ -1,0 +1,12 @@
+node_modules/
+mobile/node_modules/
+mobile/.expo/
+mobile/dist/
+mobile/android/
+mobile/ios/
+server/node_modules/
+server/data/*.db
+server/data/*.db-wal
+server/data/*.db-shm
+*.apk
+.DS_Store
